@@ -1,4 +1,6 @@
-The color scheme is based on Google's Material Design [color pallete](https://material.io/guidelines/style/color.html#color-color-palette). The various nodes are in the range between Indigo and Teal, but there are few exceptions like AudioDestination, MediaStream/Element, and ScriptProcessor. 
+# Graph Visualizer Color Scheme
+
+The color scheme is based on Google's Material Design [color palette](https://material.io/guidelines/style/color.html#color-color-palette). The various nodes are in the range between Indigo and Teal, but there are few exceptions like AudioDestination, MediaStream/Element, and ScriptProcessor. 
 
 ## AudioNode
 - Destination: `#37474F` (Blue Gray, 800)
@@ -20,5 +22,8 @@ The color scheme is based on Google's Material Design [color pallete](https://ma
 
 - Connection: `#607D8B` (Blue Gray)
 - Input port: `#4CAF50` (Green 500)
-- AudioParam input port: `#CDDC39` (Lime 500)
 - Output port: `#E91E63` (Pink 500)
+- Port text: `#000000` (Black)
+- Port stroke: `#000000` (Black)
+- AudioParam input port: `#CDDC39` (Lime 500)
+- AudioParam port text: `#B0BEC5` (Blue Gray 200)
