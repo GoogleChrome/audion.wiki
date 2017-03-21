@@ -3,8 +3,10 @@
 The color scheme is based on Google's Material Design [color palette](https://material.io/guidelines/style/color.html#color-color-palette). The various nodes are in the range between Indigo and Teal, but there are few exceptions like AudioDestination, MediaStream/Element, and ScriptProcessor. 
 
 ## AudioNode
-- Destination: `#37474F` (Blue Gray, 800)
-  + AudioDestination
+- "Non-offline" Destination: `#37474F` (Blue Gray, 800)
+  + AudioDestination of an AudioContext
+- Offline Destination: `#5D4037` (Brown, 700)
+  + AudioDestination of an OfflineAudioContext
 - Source: `#009688` (Teal, 500)
   + Oscillator, AudioBufferSource
 - Processor: `#2196F3` (Blue, 500)
