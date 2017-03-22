@@ -32,8 +32,8 @@ When benchmarking an app (for latency), disable Web Audio Inspector. Its code fo
 
 Data displayed in the pane might become out of date if the main UI thread stops (at say a breakpoint). This is because the visualization relies on messages issued in the main thread on web audio updates. When the main thread has halted, these messages are not sent to the extension.
 
-For example, to be concrete, the code may call `linearRampToValueAtTime` on an `AudioParam` right before a breakpoint. After breaking, no new messages will be issued on property updates (until the debugger continues again), yet the `AudioParam` will proceed to ramp to its target value.
+For example, to be concrete, the code may call `linearRampToValueAtTime` on an `AudioParam` right before a breakpoint. After breaking, no new messages will be issued on property updates (until the debugger continues again), yet the `AudioParam` will proceed to ramp to its target value. For similar reasons, at a breakpoint, the pane might simply not show because the extension cannot receive any data on properties.
 
-For similar reasons, at a breakpoint, the pane might simply not show because the extension cannot receive any data.
+That being said, connections within the graph (the graph structure) should remain correct because the main thread cannot execute any calls to `connect` or `disconnect` at a breakpoint.
 
 Making the debugger continue execution will prompt the pane to become back up to date.
