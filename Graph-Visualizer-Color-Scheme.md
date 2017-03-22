@@ -3,7 +3,7 @@
 The color scheme is based on Google's Material Design [color palette](https://material.io/guidelines/style/color.html#color-color-palette). Colors for `AudioNode`s range from Indigo to Teal, but some nodes such as `AudioDestination`, `MediaStream`/`Element`, and `ScriptProcessor` are exceptions.
 
 ## AudioNode
-We color `AudioNode`s based on their purpose.
+We color `AudioNode`s based on their purposes.
 
 - "Non-offline" Destination: `#37474F` (Blue Gray, 800)
   + AudioDestination of an AudioContext
