@@ -1,3 +1,5 @@
+Install Web Audio Inspector at its [Chrome Web Store page](https://chrome.google.com/webstore/detail/cmhomipkklckpomafalojobppmmidlgl).
+
 # Navigate the graph
 To view the graph,
 
